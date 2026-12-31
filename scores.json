@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-31T23:47:00Z",
+  "sources": [
+    "https://www.nba.com/games",
+    "https://www.nfl.com/schedules/"
+  ],
+  "games": [
+    {
+      "league": "NBA",
+      "scheduled": "2026-12-31T18:00:00+00:00",
+      "away": "SAS",
+      "home": "CHA",
+      "status": "final",
+      "awayScore": 115,
+      "homeScore": 93
+    },
+    {
+      "league": "NBA",
+      "scheduled": "2026-12-31T20:00:00+00:00",
+      "away": "ORL",
+      "home": "IND",
+      "status": "final",
+      "awayScore": 135,
+      "homeScore": 110
+    },
+    {
+      "league": "NBA",
+      "scheduled": "2026-12-31T20:00:00+00:00",
+      "away": "MIL",
+      "home": "ATL",
+      "status": "final",
+      "awayScore": 111,
+      "homeScore": 128
+    },
+    {
+      "league": "NBA",
+      "scheduled": "2026-12-31T20:00:00+00:00",
+      "away": "LAC",
+      "home": "CLE",
+      "status": "final",
+      "awayScore": 123,
+      "homeScore": 135
+    },
+    {
+      "league": "NBA",
+      "scheduled": "2026-12-31T21:00:00+00:00",
+      "away": "DEN",
+      "home": "MIN",
+      "status": "final",
+      "awayScore": 123,
+      "homeScore": 114
+    },
+    {
+      "league": "NBA",
+      "scheduled": "2026-12-31T23:00:00+00:00",
+      "away": "BKN",
+      "home": "SAC",
+      "status": "live",
+      "awayScore": 32,
+      "homeScore": 37,
+      "period": "Q2 9:20"
+    },
+    {
+      "league": "NBA",
+      "scheduled": "2027-01-01T01:00:00+00:00",
+      "away": "MIA",
+      "home": "OKC",
+      "status": "scheduled"
+    },
+    {
+      "league": "NBA",
+      "scheduled": "2027-01-01T01:00:00+00:00",
+      "away": "LAL",
+      "home": "NOP",
+      "status": "scheduled"
+    },
+    {
+      "league": "NBA",
+      "scheduled": "2027-01-01T02:00:00+00:00",
+      "away": "NYK",
+      "home": "PHX",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-01T01:15:00+00:00",
+      "away": "BAL",
+      "home": "CIN",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-02T21:30:00+00:00",
+      "away": "WAS",
+      "home": "JAC",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T01:00:00+00:00",
+      "away": "KC",
+      "home": "LAC",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T18:00:00+00:00",
+      "away": "NYG",
+      "home": "DAL",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T18:00:00+00:00",
+      "away": "SEA",
+      "home": "CAR",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T18:00:00+00:00",
+      "away": "LA",
+      "home": "TB",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T18:00:00+00:00",
+      "away": "PIT",
+      "home": "TEN",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T18:00:00+00:00",
+      "away": "MIN",
+      "home": "NYJ",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T18:00:00+00:00",
+      "away": "BUF",
+      "home": "MIA",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T18:00:00+00:00",
+      "away": "NO",
+      "home": "ATL",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T18:00:00+00:00",
+      "away": "IND",
+      "home": "CLE",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T21:05:00+00:00",
+      "away": "LV",
+      "home": "ARI",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T21:25:00+00:00",
+      "away": "DET",
+      "home": "CHI",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-03T21:25:00+00:00",
+      "away": "PHI",
+      "home": "SF",
+      "status": "scheduled"
+    },
+    {
+      "league": "NFL",
+      "scheduled": "2027-01-04T01:20:00+00:00",
+      "away": "DEN",
+      "home": "NE",
+      "status": "scheduled"
+    }
+  ]
+}
