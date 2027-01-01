@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "asOf": "2027-01-01T04:34:05.000Z",
+  "asOf": "2027-01-01T04:58:36.000Z",
   "sources": [
     "https://www.nba.com/games",
     "https://www.nfl.com/schedules/"
@@ -83,20 +83,18 @@
       "scheduled": "2027-01-01T02:00:00+00:00",
       "away": "NYK",
       "home": "PHX",
-      "status": "live",
-      "awayScore": 98,
-      "homeScore": 118,
-      "period": "Q4 2:53"
+      "status": "final",
+      "awayScore": 102,
+      "homeScore": 121
     },
     {
       "league": "NFL",
       "scheduled": "2027-01-01T01:15:00+00:00",
       "away": "BAL",
       "home": "CIN",
-      "status": "live",
+      "status": "final",
       "awayScore": 30,
-      "homeScore": 37,
-      "period": "Q5 7:07"
+      "homeScore": 37
     },
     {
       "league": "NFL",
