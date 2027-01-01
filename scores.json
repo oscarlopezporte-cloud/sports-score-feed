@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "asOf": "2027-01-01T02:33:09.000Z",
+  "asOf": "2027-01-01T02:58:18.000Z",
   "sources": [
     "https://www.nba.com/games",
     "https://www.nfl.com/schedules/"
@@ -66,9 +66,9 @@
       "away": "MIA",
       "home": "OKC",
       "status": "live",
-      "awayScore": 62,
-      "homeScore": 67,
-      "period": "Q3 8:39"
+      "awayScore": 87,
+      "homeScore": 86,
+      "period": "Q3 00:00"
     },
     {
       "league": "NBA",
@@ -76,9 +76,9 @@
       "away": "LAL",
       "home": "NOP",
       "status": "live",
-      "awayScore": 78,
-      "homeScore": 65,
-      "period": "Q3 8:05"
+      "awayScore": 94,
+      "homeScore": 81,
+      "period": "Q4 9:58"
     },
     {
       "league": "NBA",
@@ -86,9 +86,9 @@
       "away": "NYK",
       "home": "PHX",
       "status": "live",
-      "awayScore": 21,
-      "homeScore": 28,
-      "period": "Q1 2:04"
+      "awayScore": 36,
+      "homeScore": 50,
+      "period": "Q2 5:49"
     },
     {
       "league": "NFL",
@@ -97,8 +97,8 @@
       "home": "CIN",
       "status": "live",
       "awayScore": 17,
-      "homeScore": 10,
-      "period": "Q2 1:48"
+      "homeScore": 17,
+      "period": "Q3 14:54"
     },
     {
       "league": "NFL",
