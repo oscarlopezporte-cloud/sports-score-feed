@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "asOf": "2027-01-01T00:31:00Z",
+  "asOf": "2027-01-01T01:03:32.000Z",
   "sources": [
     "https://www.nba.com/games",
     "https://www.nfl.com/schedules/"
@@ -57,9 +57,9 @@
       "away": "BKN",
       "home": "SAC",
       "status": "live",
-      "awayScore": 72,
-      "homeScore": 59,
-      "period": "Q3 8:32"
+      "awayScore": 106,
+      "homeScore": 89,
+      "period": "Q4 8:52"
     },
     {
       "league": "NBA",
